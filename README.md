@@ -4,7 +4,7 @@ Dự án môn Học máy (Machine Learning) — giải bài toán dự báo mứ
 
 ## Thành viên nhóm
 - Thành viên 1: Ngô Đình Hưng
-- Thành viên 2: [Tên bạn cùng nhóm]
+- Thành viên 2: Phạm Minh Hoàn
 
 ## Cấu trúc thư mục
 - `data/`: Hướng dẫn tải dữ liệu (không lưu file `.csv` lớn lên Git)
