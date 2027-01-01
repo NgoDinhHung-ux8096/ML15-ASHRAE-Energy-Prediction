@@ -1,0 +1,46 @@
+{
+  "features": [
+    "building_id",
+    "site_id",
+    "primaryspaceusage",
+    "meter",
+    "hour",
+    "dayofweek",
+    "month",
+    "is_weekend",
+    "is_holiday",
+    "log_sqm",
+    "building_age",
+    "numberoffloors",
+    "airTemperature",
+    "cloudCoverage",
+    "dewTemperature",
+    "precipDepth1HR",
+    "seaLvlPressure",
+    "windDirection",
+    "windSpeed",
+    "temp_lag_3h",
+    "temp_roll_mean_3h",
+    "temp_lag_24h",
+    "temp_roll_mean_24h",
+    "temp_lag_72h",
+    "temp_roll_mean_72h",
+    "rel_humidity",
+    "HDH_18",
+    "CDH_18",
+    "m_hour_mean",
+    "m_hour_median"
+  ],
+  "cat_cols": [
+    "building_id",
+    "site_id",
+    "primaryspaceusage",
+    "meter"
+  ],
+  "meter_names": {
+    "0": "electricity",
+    "1": "chilledwater",
+    "2": "steam",
+    "3": "hotwater"
+  }
+}
